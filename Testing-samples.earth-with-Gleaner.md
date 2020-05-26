@@ -40,8 +40,8 @@ The results of this run are loaded in the sprint graph at http://graph.openknowl
 ## Goals
 The goals here are to provide a setup where we can fulling round trip the testing.  We can:
 
-* generate JSON-LD for a sample (here all fake samples)
-* publish them to landing pages (I'm using my own code for this [2]
+* generate JSON-LD for a samples
+* publish these JSON-LD data graphs to landing pages for the samples (I'm using my own code for this [2]
 * generate sitemaps  (the generation is built into [2]
 * harvest the site to a graph (and do testing like SHACL or JSON schema if we wish)  (using gleaner.io)
 * load to a triplestore  (using blazgraph for now..  Jena would be good too)
