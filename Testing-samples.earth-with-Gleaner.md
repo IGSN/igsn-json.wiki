@@ -1,4 +1,3 @@
-# Example run with Gleaner against samples.earth
 
 ## About
 Just a quick example of using Gleaner (https://gleaner.io) against the IGSN Sprint test site at https://samples.earth.  As things change during the sprint I will update this page.  
